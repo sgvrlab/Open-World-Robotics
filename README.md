@@ -18,4 +18,4 @@ conda activate starlab
 
 ## 출처 및 라이선스
 
-[움직임 시각화 코드](04_geometric_spatiotemporal_inference/model/core/utils/flow_viz.py)는 Tom Runia의 코드에서 가져왔으며 MIT 라이선스가 표기돼 있다.
+이 번들에 포함된 외부 코드의 출처와 라이선스는 [구성품별 라이선스 고지](THIRD_PARTY_NOTICES.md)에 정리한다.
