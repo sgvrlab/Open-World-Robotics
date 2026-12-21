@@ -17,4 +17,4 @@ docker run --rm -it --network none -e ROS_HOSTNAME=localhost starlab-07 bash -c 
 
 ## 출처 및 라이선스
 
-[Fetch 로봇 모델 패키지](07_safety_constrained_motion_planning/src/fetch_description/package.xml)는 [크리에이티브 커먼즈 저작자표시·비영리·동일조건변경허락 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 조건을 따른다. [Fetch 경로 계획 설정 패키지](07_safety_constrained_motion_planning/src/fetch_moveit_assistant/package.xml)와 [경로 계획 코드 패키지](07_safety_constrained_motion_planning/src/torm/package.xml)에는 BSD 라이선스가 표기돼 있다.
+Fetch 로봇 모델과 경로 계획 코드의 출처 및 라이선스는 [구성품별 라이선스 고지](THIRD_PARTY_NOTICES.md)에 정리한다.
