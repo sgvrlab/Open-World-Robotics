@@ -2,6 +2,9 @@
 
 OpenWorld Robotics는 사전에 모든 조건을 정할 수 없는 환경에서 로봇이 주변을 인지하고 행동하는 데 필요한 알고리즘을 다루는 오픈소스 연구 프로젝트다.
 
+- [SW스타랩 공개 소프트웨어 전체 목록](https://sgvr.kaist.ac.kr/swstarlab/)
+- [한국과학기술원 SGVR 연구실 홈페이지](https://sgvr.kaist.ac.kr/)
+
 ## 열린 환경 인지
 
 | 원천기술 | 다루는 문제 |
